@@ -6,7 +6,12 @@ Charles Corm (1894–1963) was a Lebanese writer, industrialist, and philanthrop
 2. Cooperation: He cooperated with Harold Beazley, a representative of the Italian subsidiary of the Ford company, an American company competing on French soil with French interests.
 
 3. Other occupation: Poet and journalist.
-He founded La Revue Phénicienne, where he expressed his support for the foundation of Lebanon and his detachment from Syria. This explains his support for tourism, as tourism was used to cement Lebanon's identity as a newly founded country.
 
-4. Non lucrative organization: He was also a member of the Société d'Encouragement Touristique, an initiative to spur the development of tourism in Mandate Lebanon.
-![charles corm conceptuel model](https://github.com/user-attachments/assets/10243321-62d9-442e-a5f5-511a7ea0e207)
+He founded La Revue Phénicienne, where he expressed his support for establishing Lebanon as a free trade country and his detachment from Syria. This also explains his support for tourism, which was used to help cement Lebanon's identity as a newly established nation.
+
+4. Non lucrative organization: He was also a member of the Société d'Encouragement Touristique, An initiative aimed at promoting tourism development in Mandate Lebanon through the construction of roads linking Beirut to the mountains and the establishment of hotels. The development of roads would increase car imports, as mentioned above, which was his lucrative activity
+
+
+![image](https://github.com/user-attachments/assets/8ac86f51-793a-49b0-9ffe-2bceca37fdc7)
+
+
