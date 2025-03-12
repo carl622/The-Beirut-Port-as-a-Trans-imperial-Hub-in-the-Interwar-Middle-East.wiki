@@ -17,5 +17,6 @@ Activity of the foreign company: Detecting the types of activities at the port a
 
 By tracking the activities of these local actors around the port and their connections to foreign companies and government official, we can trace the overlap between their political activities and economic activities related to the Port of Beirut between 1920 and 1945. 
 
-![image](https://github.com/user-attachments/assets/f4ab0601-c039-44db-bc49-ca0b6a2832b8)
+![image](https://github.com/user-attachments/assets/8352f8bc-52e0-47a8-810b-cb32111cacb8)
+
 
