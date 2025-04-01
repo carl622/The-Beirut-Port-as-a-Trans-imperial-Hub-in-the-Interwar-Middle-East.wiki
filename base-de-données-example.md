@@ -60,16 +60,16 @@ td
 
 person | confession | gender | political ideology | lucrative occupation | sector | foreign company | non lucrative organization | sector of non lucrative   organization activity | other occupation/public life   involvement | sources
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-alfred naccache | maronite | male | libanist |   |   |   | touring club of syria and lebanon 1920 , socite dencouragement   touristique 1935 | tourism | president 1941-1943 |  
-charles helou | maronite | male | libanist |   |   |   |   |   | cofounder of phalangist party / journalist |  
-henri pharaoun | catholique | male | libanist | real estate developper hotels | real estate |   | societe dencouragement touristique 1935 | tourism | lebanese deputy 1943-1946 |  
-charles corm | maronite | male | libanist | agent de ford | importation and exportation | ford american company | societe dencouragement touristique 1935 societe des amis des   arbres 1934 | tourism | journalist |  
-alfred sursock | orthodox | male | libanist | concessionary in la compagnie du port |   |   | touring club of syria | tourism |   |  
-farid edde | maronite | male | libanist | president of the societe de navigation orientale | tourism/transportation of pilgrims |   |   |   |   |  
-emile edde | maronite | male | libanist | lawyer for french concessionary companies |   |   | societe dencouragement touristique 1935 | tourism | president of lebanon 1936 1941 |  
-michel chiha | catholique | male | libanist | banker | banker |   | societe dencouragement touristique 1935 | tourism | advisor of president bechara el khoury / journalist |  
-donna maria sursock | orthodox | female |   | owner of hotels around beirut |   |   | societe dencouragement touristique 1935 | tourism |   |  
-abdallah beyhum | sunni muslim | male |   | member of the borad od the societe de navigation orientale | tourism/ transportation of pilgrims |   | tourig club of syria and lebanon | tourism | prime minister of lebanon 1934-1936 |  
+alfred naccache | maronite | man | libanist |   |   |   | touring club of syria and lebanon 1920 , socite dencouragement   touristique 1935 | tourism | president 1941-1943 |  
+charles helou | maronite | man| libanist |   |   |   |   |   | cofounder of phalangist party / journalist |  
+henri pharaoun | catholique | man | libanist | real estate developper hotels | real estate |   | societe dencouragement touristique 1935 | tourism | lebanese deputy 1943-1946 |  
+charles corm | maronite | man | libanist | agent de ford | importation and exportation | ford american company | societe dencouragement touristique 1935 societe des amis des   arbres 1934 | tourism | journalist |  
+alfred sursock | orthodox | man | libanist | concessionary in la compagnie du port |   |   | touring club of syria | tourism |   |  
+farid edde | maronite | man | libanist | president of the societe de navigation orientale | tourism/transportation of pilgrims |   |   |   |   |  
+emile edde | maronite | man| libanist | lawyer for french concessionary companies |   |   | societe dencouragement touristique 1935 | tourism | president of lebanon 1936 1941 |  
+michel chiha | catholique | man | libanist | banker | banker |   | societe dencouragement touristique 1935 | tourism | advisor of president bechara el khoury / journalist |  
+donna maria sursock | orthodox | women |   | owner of hotels around beirut |   |   | societe dencouragement touristique 1935 | tourism |   |  
+abdallah beyhum | sunni muslim | man |   | member of the borad od the societe de navigation orientale | tourism/ transportation of pilgrims |   | tourig club of syria and lebanon | tourism | prime minister of lebanon 1934-1936 |  
 henri gouraud |   |   |   |   |   |   |   |   |   |  
 albert achard |   |   |   |   |   |   |   |   |   |  
 monicault |   |   |   |   |   |   |   |   |   |  
