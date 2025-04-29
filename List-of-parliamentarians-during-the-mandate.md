@@ -27,3 +27,9 @@ https://en.wikipedia.org/wiki/List_of_presidents_of_Lebanon
 
 https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Lebanon 
 
+
+
+### List of speakers of the Parliament of Lebanon 
+
+https://en.wikipedia.org/wiki/List_of_speakers_of_the_Parliament_of_Lebanon
+
